@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Execstore</title>
+  <meta name="description" content="Roblox executor keys. Instant delivery, 24/7 support, warranty.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23000'/%3E%3Ctext x='32' y='44' font-family='monospace' font-size='30' font-weight='bold' fill='%23fff' text-anchor='middle'%3E%26gt;_%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=11">
+  <script src="https://checkout.komerza.com/embed/embed.iife.js" defer></script>
+</head>
+<body>
+
+  <main>
+
+    <section class="hero">
+      <div class="container hero-content">
+        <h1 class="hero-title">EXECSTORE</h1>
+        <p class="hero-sub">Place for premium executors</p>
+        <div class="hero-cta">
+          <a class="btn btn-lg" href="#" onclick="document.getElementById('catalog').scrollIntoView({behavior:'smooth'});return false">View Catalog</a>
+          <a class="btn btn-lg btn-ghost" href="https://discord.gg/EGWGAApK57" target="_blank" rel="noopener">Discord</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider-line"></div>
+
+    <section class="section" id="catalog">
+      <div class="container">
+        <div class="sec-head">
+          <p class="sec-tag">CATALOG</p>
+          <h2>Choose your executor</h2>
+        </div>
+
+        <div class="grid">
+
+          <article class="card">
+            <div class="media">
+              <img src="img/nexus.png" alt="Nexus" loading="lazy" onerror="this.onerror=null;this.style.display='none';this.closest('.media').classList.add('img-missing')">
+              <div class="ph">NEXUS</div>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <img class="card-logo" src="img/logo-nexus.png" alt="" onerror="this.style.display='none'">
+                <h3>Nexus</h3>
+              </div>
+              <div class="prices">
+                <div class="price-row"><span>Week</span><b>$2.99</b></div>
+                <div class="price-row"><span>Month</span><b>$9.99</b></div>
+              </div>
+              <a class="btn btn-block" href="nexus/">Buy Key</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="media">
+              <img src="img/radeon.png?v=2" alt="Radeon" loading="lazy" onerror="this.onerror=null;this.style.display='none';this.closest('.media').classList.add('img-missing')">
+              <div class="ph">RADEON</div>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <img class="card-logo" src="img/logo-radeon.png" alt="" onerror="this.style.display='none'">
+                <h3>Radeon</h3>
+              </div>
+              <div class="prices">
+                <div class="price-row"><span>Month</span><b>$2.99</b></div>
+                <div class="price-row"><span>Lifetime</span><b>$4.99</b></div>
+              </div>
+              <a class="btn btn-block" href="Radeon/">Buy Key</a>
+            </div>
+          </article>
+
+        </div>
+        <p class="empty-stock" id="emptyStock" style="display:none">Nothing is in stock right now, wait for the next restock...</p>
+      </div>
+    </section>
+
+    <section class="section alt" id="why">
+      <div class="container">
+        <div class="sec-head">
+          <p class="sec-tag">WHY US</p>
+          <h2>Why people buy from us</h2>
+        </div>
+        <div class="grid-feats">
+          <div class="feat">
+            <span class="feat-num">01</span>
+            <h3>Instant delivery</h3>
+            <p>Bot sends the key on Discord right after payment — no waiting.</p>
+          </div>
+          <div class="feat">
+            <span class="feat-num">02</span>
+            <h3>Best prices</h3>
+            <p>We buy wholesale directly from developers and share the discount with you.</p>
+          </div>
+          <div class="feat">
+            <span class="feat-num">03</span>
+            <h3>24/7 support</h3>
+            <p>A real person answers on Discord anytime.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+      <a class="logo" href="#top">EXEC<span>STORE</span></a>
+          <p class="footer-desc">Reselling Roblox executor keys. Instant delivery, honest prices, 24/7 support.</p>
+        </div>
+        <div>
+          <h4>CONTACTS</h4>
+          <a href="https://discord.gg/EGWGAApK57" target="_blank" rel="noopener">Discord — @agikshop</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year">2026</span> EXECSTORE. All rights reserved.</p>
+        <p class="disclaimer">This site is not affiliated with Roblox Corporation. All trademarks belong to their respective owners. Keys are intended for personal use.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-overlay" id="productModal">
+    <div class="modal">
+      <button class="modal-close" id="modalClose">&times;</button>
+      <div class="modal-left">
+        <div class="modal-img-wrap">
+          <img id="modalImg" src="" alt="">
+          <div class="modal-img-ph" id="modalImgPh"></div>
+        </div>
+        <div class="modal-desc-box">
+          <p class="modal-desc-text" id="modalDesc"></p>
+        </div>
+      </div>
+      <div class="modal-right">
+        <h2 id="modalTitle"></h2>
+        <div class="modal-price" id="modalPrice"></div>
+        <div class="modal-divider"></div>
+        <p class="modal-variant-label">Choose variant</p>
+        <div class="modal-variants" id="modalVariants"></div>
+        <button class="btn btn-lg modal-buy-btn" id="modalBuyBtn">Buy Now</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose">&times;</button>
+    <img id="lightboxImg" src="" alt="">
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

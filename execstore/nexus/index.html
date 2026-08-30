@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nexus — Execstore</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23000'/%3E%3Ctext x='32' y='44' font-family='monospace' font-size='30' font-weight='bold' fill='%23fff' text-anchor='middle'%3E%26gt;_%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css?v=11">
+  <script src="https://checkout.komerza.com/embed/embed.iife.js" defer></script>
+  <style>
+    .product-page { min-height: 100vh; display: flex; align-items: center; padding: 60px; gap: 60px; }
+    .product-left { flex: 0 0 420px; display: flex; flex-direction: column; gap: 24px; }
+    .product-left img { width: 100%; border-radius: var(--r-lg); border: 1px solid var(--line); }
+    .product-left .desc { color: var(--muted); font-size: 0.95rem; line-height: 1.6; }
+    .product-right { flex: 1; display: flex; flex-direction: column; justify-content: center; }
+    .product-right h1 { font-family: var(--font-head); font-size: clamp(2rem, 4vw, 3rem); font-weight: 700; margin-bottom: 36px; }
+    .variant-btn { display: flex; align-items: center; justify-content: space-between; padding: 18px 24px; border: 1px solid var(--line-strong); border-radius: var(--r-md); cursor: pointer; transition: border-color 0.2s, background 0.2s; background: none; color: var(--text); font-family: var(--font); width: 100%; max-width: 460px; text-align: left; margin-bottom: 14px; }
+    .variant-btn:hover { border-color: var(--text); background: rgba(255, 255, 255, 0.03); }
+    .variant-name { font-weight: 600; font-size: 1rem; }
+    .variant-price { font-weight: 700; font-size: 1.1rem; }
+    .back-link { font-family: var(--font-mono); font-size: 0.85rem; color: var(--muted); margin-bottom: 10px; }
+    .back-link a { color: var(--text); text-decoration: none; }
+    .back-link a:hover { text-decoration: underline; }
+    @media (max-width: 800px) {
+      .product-page { flex-direction: column; padding: 40px 24px; gap: 30px; }
+      .product-left { flex: none; width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="product-page">
+    <div class="product-left">
+      <div class="back-link"><a href="../">&larr; Back to catalog</a></div>
+      <img src="../img/nexus.png" alt="Nexus Executor" onerror="this.style.display='none'">
+      <p class="desc">Nexus, a Lua executor for Roblox. Fast, stable, built to last. Has quick updates, almost zero problems and has 24/7 support to fix any problems you have.</p>
+    </div>
+    <div class="product-right">
+      <h1>Nexus</h1>
+      <button class="variant-btn" onclick="buy('83779f52-3cf6-4ad7-a620-1d1f5d05368b')">
+        <span class="variant-name">Nexus Weekly Key</span>
+        <span class="variant-price">$2.99</span>
+      </button>
+      <button class="variant-btn" onclick="buy('c18af0f9-0381-4603-abe4-2a7327dd48e2')">
+        <span class="variant-name">Nexus Monthly Key</span>
+        <span class="variant-price">$9.99</span>
+      </button>
+    </div>
+  </div>
+  <script>
+    function buy(productId) {
+      Komerza.open({
+        items: [{ productId: productId, quantity: 1 }],
+        theme: 'dark'
+      });
+    }
+  </script>
+</body>
+</html>
